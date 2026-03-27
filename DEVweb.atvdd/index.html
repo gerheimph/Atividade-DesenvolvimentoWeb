@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Atividade DOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>DOM: Página Interativa com JavaScript</h1>
+
+    <h2>Contador</h2>
+    <button onclick="incrementar()">Incrementar</button>
+    <button onclick="decrementar()">Decrementar</button>
+    <p id="contador">0</p>
+
+    <h2>Adicionar Texto</h2>
+    <input type="text" id="texto" placeholder="Digite algo..." onkeydown="adicionarTexto(event)"
+        oninput="contarCaracteres()">
+
+    <p id="charCount">0 caracteres</p>
+
+    <div id="paragrafos"></div>
+
+    <h2>Adicionar Lista</h2>
+    <label>Tipo de lista:</label>
+    <div class="grupo-lista">
+        <select id="tipoLista">
+            <option value="ul">Lista Não Ordenada</option>
+            <option value="ol">Lista Ordenada</option>
+        </select>
+
+        <button onclick="adicionarLista()">Adicionar Lista</button>
+    </div>
+
+    <div id="listas"></div>
+
+    <h2>Reset</h2>
+    <a href="#" class="animated-button1" onclick="resetar()">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        Resetar Tudo
+    </a>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
